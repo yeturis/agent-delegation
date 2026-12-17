@@ -1,0 +1,28 @@
+{
+  "grant_id": "project-alpha-read-001",
+  "parent_grant_id": null,
+  "principal": {
+    "issuer": "host",
+    "id": "user:42"
+  },
+  "agent": {
+    "issuer": "host",
+    "id": "agent:research"
+  },
+  "approver": {
+    "issuer": "host",
+    "id": "approver:security"
+  },
+  "invocation": {
+    "server": "storage",
+    "tool": "read_object",
+    "resource": "project://alpha/report.csv",
+    "arguments": {
+      "columns": ["date", "total"],
+      "version": 3
+    }
+  },
+  "lifetime_seconds": 300,
+  "revocation_epoch": 0,
+  "single_use": true
+}

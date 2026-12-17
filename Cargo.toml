@@ -1,0 +1,22 @@
+[package]
+name = "agent-delegation"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Task-scoped, exact-bound authority grants for agent tool use"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/yeturis/agent-delegation"
+
+[dependencies]
+ed25519-dalek = { version = "2.2.0", features = ["std"] }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.150"
+sha2 = "0.10"
+
+[dev-dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"

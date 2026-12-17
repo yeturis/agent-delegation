@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "name": "agent-delegation",
+  "version": "0.1.0",
+  "description": "Task-scoped, exact-bound authority grants for agent tool calls",
+  "license": "MIT",
+  "runtime": {
+    "type": "rust",
+    "executable": "agent-delegation",
+    "sdk": "agent-delegation"
+  },
+  "capabilities": [
+    "authority-grant",
+    "exact-invocation-binding",
+    "signed-approval",
+    "signed-receipt",
+    "single-use-consumption",
+    "revocation-epoch",
+    "policy-adapter"
+  ],
+  "policy_boundary": {
+    "default": "fail-closed",
+    "mode": "supplemental",
+    "command_contract": {
+      "stdin": "application/json",
+      "stdout": {
+        "allowed": "boolean"
+      }
+    }
+  },
+  "commands": [
+    "approve",
+    "check",
+    "revoke-grant",
+    "set-epoch",
+    "verify-receipt"
+  ]
+}
