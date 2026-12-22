@@ -1,5 +1,7 @@
 # agent-delegation
 
+Part of [Agent Kit](https://github.com/yeturis/agent-kit), a model-agnostic catalog of independent agent plugins and SDKs.
+
 Rust SDK and CLI for task-scoped authority grants at an agent tool boundary.
 It binds approval to one server, tool, resource, and canonical JSON argument
 set. It does not authenticate users, define identity policy, or replace an
