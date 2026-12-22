@@ -1,4 +1,4 @@
-# agent-delegation
+# Agent Delegation
 
 Part of [Agent Kit](https://github.com/yeturis/agent-kit), a model-agnostic catalog of independent agent plugins and SDKs.
 
@@ -6,6 +6,16 @@ Rust SDK and CLI for task-scoped authority grants at an agent tool boundary.
 It binds approval to one server, tool, resource, and canonical JSON argument
 set. It does not authenticate users, define identity policy, or replace an
 existing governance service.
+
+**Approve one exact invocation, not an entire tool or agent.** The host retains identity and policy; this boundary records scoped evidence.
+
+## Choose it when
+
+- An approval must cover one exact server, tool, resource, and canonical JSON argument set, not a broad permission.
+- A grant needs expiry, revocation, optional single use, and signed evidence that survives host-side verification.
+- The host already owns identity and policy. This plugin does not authenticate users or replace an existing governance service.
+
+Start with `cargo run -- help` to inspect the CLI, or run `cargo test --locked --offline --all-targets`. Pair it with [Agent Task-Bound Writes](https://github.com/yeturis/agent-task-bound-writes) when the current task must also match the proposed invocation.
 
 ## Security model
 
